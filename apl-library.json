@@ -1,0 +1,20 @@
+{
+  "name": "validate_pyproject",
+  "package": "validate-pyproject",
+  "version": "1.0.0",
+  "title": "مكتبة validate_pyproject — مكتبة validate_pyproject للغة APL للغة APL",
+  "description": "مكتبة validate_pyproject للغة APL. كلمات عربية للغة APL تلف حزمة validate_pyproject.",
+  "entry": "validate_pyproject_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "validate-pyproject"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "validate_pyproject"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-validate_pyproject"
+}
