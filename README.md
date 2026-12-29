@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة validate_pyproject للغة APL
 
 مكتبة validate_pyproject للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `validate_pyproject`.
